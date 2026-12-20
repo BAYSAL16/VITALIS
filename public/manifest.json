@@ -1,0 +1,13 @@
+{
+  "name": "VITALIS",
+  "short_name": "VITALIS",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0B111B",
+  "theme_color": "#22C7D8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
