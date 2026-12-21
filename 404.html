@@ -23,11 +23,11 @@
         flex: 1;
       }
     </style>
-  <link rel="shortcut icon" href="/vitalis/favicon.ico" />
-    <link rel="manifest" href="manifest.json" />
+  <link rel="shortcut icon" href="/VITALIS/favicon.ico" />
+    <link rel="manifest" href="/VITALIS/manifest.json" />
     <meta name="theme-color" content="#0B111B" />
     <meta name="description" content="VITALIS — 3D anatomi keşfi, etkileşimli vücut haritası, vücut sistemleri, organ laboratuvarı ve eğitim odaklı sağlık bilgi platformu" />
-    <link rel="apple-touch-icon" href="icon-192.png" />
+    <link rel="apple-touch-icon" href="/VITALIS/icon-192.png" />
 </head>
 
   <body>
@@ -37,11 +37,13 @@
     </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/vitalis/_expo/static/js/web/entry-b3db179fe86458a00d7b918f9eefbf7e.js" defer></script>
+  <script src="/VITALIS/_expo/static/js/web/entry-9aad015dd741124d69c36ce9f0e36bc4.js" defer></script>
 
     <script>
       if ("serviceWorker" in navigator) {
-        window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
+        window.addEventListener("load", () =>
+          navigator.serviceWorker.register("/VITALIS/sw.js", { scope: "/VITALIS/" })
+        );
       }
     </script>
 </body>
