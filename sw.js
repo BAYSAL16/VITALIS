@@ -1,6 +1,6 @@
 // Basit service worker: açılan dosyaları önbelleğe alır,
 // internet yokken önbellekteki kopyayı verir.
-const ONBELLEK = "vitalis-v2";
+const ONBELLEK = "vitalis-v3";
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
